@@ -25,6 +25,10 @@ export class ReqresClient {
     });
   }
 
+  async getUsers(): Promise<AxiosResponse> {
+  return this.client.get("/users");
+}
+
   async getUser(userId: string): Promise<AxiosResponse> {
     return this.client.get(`/users/${userId}`);
   }

@@ -2,6 +2,10 @@ Feature: Simple API testing with BDD
   As a beginner tester
   I want to call a public API and validate the response
 
+  Scenario: List users from ReqRes
+    Given I request the list of users
+    Then the response should include a list of users
+  
   Scenario: Get a user from ReqRes
     Given I request user "2"
     Then the response first name should be "Janet"

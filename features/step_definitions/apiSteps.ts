@@ -7,6 +7,16 @@ let lastResponse: any;
 let lastStatusCode: number | undefined;
 let createdUserId: string | undefined;
 
+Given("I request the list of users", async function () {
+  const response = await reqresClient.getUsers();
+  lastResponse = response.data;
+  lastStatusCode = response.status;
+});
+
+Then("the response should include a list of users", function () {
+  expect(lastResponse?.data).to.be.an("array");
+});
+
 Given("I request user {string}", async function (userId: string) {
   const response = await reqresClient.getUser(userId);
   lastResponse = response.data?.data ?? response.data;
