@@ -35,11 +35,14 @@ npm test
 - `features/api.feature` - the BDD scenarios written in Gherkin
 - `features/step_definitions/apiSteps.ts` - the step definitions that make the API calls and assert the responses
 
+
+
 ## What this project demonstrates
 
 - how to structure a simple API test project
 - how Gherkin scenarios map to step definitions
 - how to send and validate GET, POST, PUT, and DELETE requests
+- how to test a negative case by requesting a non-existent user and expecting a 404 response
 
 ## Learning notes
 
